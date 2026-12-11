@@ -1,0 +1,63 @@
+{
+  "ob_version": "OB55",
+  "freefire_max": {
+    "initBase": "0xA4632F0",
+    "staticClass": "0x5C",
+    "currentMatch": "0x50",
+    "matchStatus": "0x8C",
+    "localPlayer": "0x94",
+    "dictionaryEntities": "0x68",
+    "playerIsDead": "0x50",
+    "playerName": "0x324",
+    "playerData": "0x48",
+    "playerShadowBase": "0x1A70",
+    "xPose": "0x78",
+    "avatarManager": "0x50C",
+    "avatar": "0xA8",
+    "avatarIsVisible": "0x95",
+    "avatarData": "0x14",
+    "avatarDataIsTeam": "0x59",
+    "followCamera": "0x49C",
+    "camera": "0x18",
+    "cameraBase": "0x8",
+    "viewMatrix": "0xE8",
+    "mainCameraTransform": "0x290",
+    "boneHead": "0x4A4",
+    "boneRoot": "0x4B8",
+    "skelBones": [
+      "0x4AC", "0x4A8", "0x4D8", "0x4EC",
+      "0x4E4", "0x4DC", "0x4E8", "0x4E0",
+      "0x4C0", "0x4C8", "0x4C4", "0x4CC"
+    ]
+  },
+  "freefire_india": {
+    "initBase": "0xA986E9C",
+    "staticClass": "0x5C",
+    "currentMatch": "0x50",
+    "matchStatus": "0x8C",
+    "localPlayer": "0x94",
+    "dictionaryEntities": "0x68",
+    "playerIsDead": "0x50",
+    "playerName": "0x2DC",
+    "playerData": "0x48",
+    "playerShadowBase": "0x18B8",
+    "xPose": "0x78",
+    "avatarManager": "0x4C0",
+    "avatar": "0xA8",
+    "avatarIsVisible": "0x95",
+    "avatarData": "0x14",
+    "avatarDataIsTeam": "0x59",
+    "followCamera": "0x450",
+    "camera": "0x18",
+    "cameraBase": "0x8",
+    "viewMatrix": "0xE8",
+    "mainCameraTransform": "0x24C",
+    "boneHead": "0x458",
+    "boneRoot": "0x46C",
+    "skelBones": [
+      "0x460", "0x45C", "0x48C", "0x4A0",
+      "0x498", "0x490", "0x49C", "0x494",
+      "0x4C0", "0x474", "0x4C4", "0x478"
+    ]
+  }
+}
